@@ -1,16 +1,12 @@
 {
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-01",
  "held": [
   {
-   "id": "5090",
-   "reason": "48% move needs 2 hosts agreeing, found 1"
+   "id": "5080",
+   "reason": "older than the current price"
   },
   {
    "id": "strix",
-   "reason": "source date past the age limit"
-  },
-  {
-   "id": "macm5",
    "reason": "source date past the age limit"
   }
  ],
@@ -196,7 +192,7 @@
    ]
   },
   "5090": {
-   "as_of": "2026-09",
+   "as_of": "2026-11-30",
    "hist": [
     [
      "2025-01",
@@ -221,18 +217,30 @@
     [
      "2026-09",
      4930
+    ],
+    [
+     "2026-11",
+     6800
     ]
    ],
-   "price": 4930,
+   "price": 6800,
    "sources": [
     {
-     "name": "capitalandcompute",
-     "url": "https://capitalandcompute.net/gpu-prices/nvidia/"
+     "name": "NoobFeed",
+     "url": "https://www.noobfeed.com/hardware/graphics-card-price-global-market"
+    },
+    {
+     "name": "Tech Insider",
+     "url": "https://tech-insider.org/gpu-price-tracking-2026-rtx-5090-6919-tomshardware-lowest-prices/"
+    },
+    {
+     "name": "ComputingForGeeks",
+     "url": "https://computingforgeeks.com/gpu-prices/"
     }
    ]
   },
   "ddr5": {
-   "as_of": "2026-11-21",
+   "as_of": "2026-11-23",
    "hist": [
     [
      "2025-01",
@@ -252,39 +260,47 @@
     ],
     [
      "2026-11",
-     487.99
+     439
     ]
    ],
-   "price": 487.99,
+   "price": 439,
    "sources": [
     {
-     "name": "ComputingForGeeks RAM prices 2027",
-     "url": "https://computingforgeeks.com/ram-prices-2027/"
+     "name": "Digital Citizen",
+     "url": "https://www.digitalcitizen.life/ddr5-ram-prices-surge-to-499-for-32gb-as-global-memory-shortage-pushes-ddr4-costs-higher/"
     },
     {
-     "name": "Tech Insider DDR5 (cheapest listing, Nov 12)",
-     "url": "https://tech-insider.org/ddr5-ram-price-450-ai-shortage-2026/"
+     "name": "ComputingForGeeks",
+     "url": "https://computingforgeeks.com/ram-prices/"
     }
    ]
   },
   "macm5": {
-   "as_of": "2026-10",
+   "as_of": "2026-12-01",
    "hist": [
     [
      "2026-10",
      5099
+    ],
+    [
+     "2026-12",
+     5899
     ]
    ],
-   "price": 5099,
+   "price": 5899,
    "sources": [
     {
-     "name": "openclawdc",
-     "url": "https://openclawdc.com/blog/ryzen-ai-max-395-alternative-local-llm/"
+     "name": "B&H Photo",
+     "url": "https://www.bhphotovideo.com/c/product/1997809-REG/apple_ms_m5m_17_mac_studio_m5_max.html"
+    },
+    {
+     "name": "Micro Center",
+     "url": "https://www.microcenter.com/product/715553/apple-mac-studio-z1u4000f2-(mid-2026)-desktop-computer"
     }
    ]
   },
   "nvme": {
-   "as_of": "2026-11-20",
+   "as_of": "2026-11-30",
    "hist": [
     [
      "2025-10",
@@ -300,19 +316,19 @@
     ],
     [
      "2026-11",
-     319
+     249
     ]
    ],
-   "price": 319,
+   "price": 249,
    "sources": [
     {
-     "name": "ComputingForGeeks Black Friday SSD deals (Crucial P310 2TB)",
-     "url": "https://computingforgeeks.com/black-friday-ssd-deals/"
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/crucials-2tb-pcie-4-0-ssd-is-the-least-expensive-2tb-gen4-ssd-available-right-now-expand-update-your-pc-storage-with-the-e100-for-only-usd249-during-cyber-monday-deals"
     }
    ]
   },
   "pro6000": {
-   "as_of": "2026-11-09",
+   "as_of": "2026-11-14",
    "hist": [
     [
      "2025-10",
@@ -324,23 +340,23 @@
     ],
     [
      "2026-11",
-     15300
+     16000
     ]
    ],
-   "price": 15300,
+   "price": 16000,
    "sources": [
     {
-     "name": "OpenClaw DC 48GB VRAM guide",
-     "url": "https://openclawdc.com/blog/best-48gb-vram-setup-local-llm/"
+     "name": "OpenClaw DC (NVIDIA list price)",
+     "url": "https://openclawdc.com/gear/rtx-pro-6000/"
     },
     {
-     "name": "Wccftech (NVIDIA marketplace, Aug 12)",
+     "name": "Wccftech",
      "url": "https://wccftech.com/nvidia-96-gb-rtx-pro-6000-blackwell-now-costs-16000-usd-double-its-original-price/"
     }
    ]
   },
   "spark": {
-   "as_of": "2026-11-21",
+   "as_of": "2026-11-27",
    "hist": [
     [
      "2025-10",
@@ -358,12 +374,12 @@
    "price": 6950,
    "sources": [
     {
-     "name": "ComputingForGeeks DGX Spark vs Strix Halo vs Mac Studio",
-     "url": "https://computingforgeeks.com/dgx-spark-vs-strix-halo-vs-mac-studio/"
+     "name": "OpenClaw DC",
+     "url": "https://openclawdc.com/gear/dgx-spark/"
     },
     {
-     "name": "Tech Insider DGX Spark vs Mac Studio",
-     "url": "https://tech-insider.org/dgx-spark-vs-mac-studio-2026/"
+     "name": "Micro Center",
+     "url": "https://www.microcenter.com/product/699008/nvidia-dgx-spark"
     }
    ]
   },
@@ -394,7 +410,7 @@
  },
  "schema": 1,
  "signal": {
-  "generated_at": "2026-11-27T12:35:00.478584+00:00",
+  "generated_at": "2026-12-01T12:30:04.031179+00:00",
   "items": {
    "3090": {
     "used": {
