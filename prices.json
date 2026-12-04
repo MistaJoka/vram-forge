@@ -1,6 +1,31 @@
 {
- "generated_at": "2026-12-03",
- "held": [],
+ "generated_at": "2026-12-04",
+ "held": [
+  {
+   "id": "3090",
+   "reason": "older than the current price"
+  },
+  {
+   "id": "4090",
+   "reason": "older than the current price"
+  },
+  {
+   "id": "5080",
+   "reason": "older than the current price"
+  },
+  {
+   "id": "5060ti",
+   "reason": "older than the current price"
+  },
+  {
+   "id": "5070ti",
+   "reason": "older than the current price"
+  },
+  {
+   "id": "strix",
+   "reason": "source date past the age limit"
+  }
+ ],
  "items": {
   "3090": {
    "as_of": "2026-11-14",
@@ -231,7 +256,7 @@
    ]
   },
   "ddr5": {
-   "as_of": "2026-11-23",
+   "as_of": "2026-12-04",
    "hist": [
     [
      "2025-01",
@@ -252,22 +277,26 @@
     [
      "2026-11",
      439
+    ],
+    [
+     "2026-12",
+     539.99
     ]
    ],
-   "price": 439,
+   "price": 539.99,
    "sources": [
     {
-     "name": "Digital Citizen",
-     "url": "https://www.digitalcitizen.life/ddr5-ram-prices-surge-to-499-for-32gb-as-global-memory-shortage-pushes-ddr4-costs-higher/"
+     "name": "Micro Center G.Skill Flare X5 32GB (2x16GB) DDR5-6000 CL36",
+     "url": "https://www.microcenter.com/product/653727/gskill-flare-x5-series-32gb-(2-x-16gb)-ddr5-6000-pc5-48000-cl36-dual-channel-desktop-memory-kit-f5-6000j3636f16gx2-fx5-black"
     },
     {
-     "name": "ComputingForGeeks",
-     "url": "https://computingforgeeks.com/ram-prices/"
+     "name": "Newegg G.Skill Trident Z5 RGB 32GB (2x16GB) DDR5-6000 CL36",
+     "url": "https://www.newegg.com/g-skill-trident-z5-rgb-series-32gb-ddr5-6000-cas-latency-cl36-desktop-memory-black/p/N82E16820374351"
     }
    ]
   },
   "macm5": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-04",
    "hist": [
     [
      "2026-10",
@@ -281,17 +310,17 @@
    "price": 5899,
    "sources": [
     {
-     "name": "B&H Photo",
-     "url": "https://www.bhphotovideo.com/c/product/1997809-REG/apple_ms_m5m_17_mac_studio_m5_max.html"
+     "name": "Apple Store Mac Studio M5 Max 128GB/2TB",
+     "url": "https://www.apple.com/shop/buy-mac/mac-studio/m5-max-chip-18-core-cpu-40-core-gpu-128gb-memory-2tb-storage"
     },
     {
-     "name": "Micro Center",
-     "url": "https://www.microcenter.com/product/715553/apple-mac-studio-z1u4000f2-(mid-2026)-desktop-computer"
+     "name": "B&H Photo Mac Studio M5 Max 128GB/2TB",
+     "url": "https://www.bhphotovideo.com/c/product/1997808-REG/apple_ms_m5m_16_mac_studio_m5_max.html"
     }
    ]
   },
   "nvme": {
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-04",
    "hist": [
     [
      "2025-10",
@@ -308,18 +337,26 @@
     [
      "2026-11",
      249
+    ],
+    [
+     "2026-12",
+     269.99
     ]
    ],
-   "price": 249,
+   "price": 269.99,
    "sources": [
     {
-     "name": "Tom's Hardware",
+     "name": "Newegg Samsung 990 PRO 2TB",
+     "url": "https://www.newegg.com/samsung-2tb-990-pro-nvme-2-0/p/N82E16820147861"
+    },
+    {
+     "name": "Tom's Hardware: Crucial E100 2TB Gen4 deal",
      "url": "https://www.tomshardware.com/pc-components/crucials-2tb-pcie-4-0-ssd-is-the-least-expensive-2tb-gen4-ssd-available-right-now-expand-update-your-pc-storage-with-the-e100-for-only-usd249-during-cyber-monday-deals"
     }
    ]
   },
   "pro6000": {
-   "as_of": "2026-11-14",
+   "as_of": "2026-12-04",
    "hist": [
     [
      "2025-10",
@@ -332,17 +369,25 @@
     [
      "2026-11",
      16000
+    ],
+    [
+     "2026-12",
+     16499.99
     ]
    ],
-   "price": 16000,
+   "price": 16499.99,
    "sources": [
     {
-     "name": "OpenClaw DC (NVIDIA list price)",
-     "url": "https://openclawdc.com/gear/rtx-pro-6000/"
+     "name": "Micro Center PNY RTX Pro 6000 Blackwell Workstation Edition",
+     "url": "https://www.microcenter.com/product/694549/pny-nvidia-rtx-pro-6000-blackwell-workstation-edition-dual-fan-ai-workstation-graphics-card"
     },
     {
-     "name": "Wccftech",
-     "url": "https://wccftech.com/nvidia-96-gb-rtx-pro-6000-blackwell-now-costs-16000-usd-double-its-original-price/"
+     "name": "Newegg NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+     "url": "https://www.newegg.com/nvidia-blackwell-rtx-pro-6000-96gb-graphic-card/p/N82E16814132106"
+    },
+    {
+     "name": "Micro Center NVIDIA RTX PRO 6000 Blackwell Workstation Edition (OEM)",
+     "url": "https://www.microcenter.com/product/711665/nvidia-rtx-pro-6000-blackwell-workstation-edition-dual-fan-ai-workstation-graphics-card-(oem)"
     }
    ]
   },
@@ -401,7 +446,7 @@
  },
  "schema": 1,
  "signal": {
-  "generated_at": "2026-12-03T12:41:14.325539+00:00",
+  "generated_at": "2026-12-04T12:37:48.406838+00:00",
   "items": {
    "3090": {
     "used": {
