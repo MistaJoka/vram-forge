@@ -1,31 +1,6 @@
 {
- "generated_at": "2026-12-04",
- "held": [
-  {
-   "id": "3090",
-   "reason": "older than the current price"
-  },
-  {
-   "id": "4090",
-   "reason": "older than the current price"
-  },
-  {
-   "id": "5080",
-   "reason": "older than the current price"
-  },
-  {
-   "id": "5060ti",
-   "reason": "older than the current price"
-  },
-  {
-   "id": "5070ti",
-   "reason": "older than the current price"
-  },
-  {
-   "id": "strix",
-   "reason": "source date past the age limit"
-  }
- ],
+ "generated_at": "2026-12-05",
+ "held": [],
  "items": {
   "3090": {
    "as_of": "2026-11-14",
@@ -420,7 +395,7 @@
    ]
   },
   "strix": {
-   "as_of": "2026-10",
+   "as_of": "2026-12-03",
    "hist": [
     [
      "2025-10",
@@ -433,20 +408,28 @@
     [
      "2026-10",
      3500
+    ],
+    [
+     "2026-12",
+     3899.99
     ]
    ],
-   "price": 3500,
+   "price": 3899.99,
    "sources": [
     {
-     "name": "openclawdc",
-     "url": "https://openclawdc.com/blog/ryzen-ai-max-395-alternative-local-llm/"
+     "name": "ComputingForGeeks \u2013 Mini PC Prices (median of 21 in-stock Amazon US 128GB Ryzen ",
+     "url": "https://computingforgeeks.com/mini-pc-prices/"
+    },
+    {
+     "name": "ComputingForGeeks \u2013 Ryzen AI Max+ 395 mini PC comparison (median 128GB price, sn",
+     "url": "https://computingforgeeks.com/ryzen-ai-max-395-mini-pc-comparison/"
     }
    ]
   }
  },
  "schema": 1,
  "signal": {
-  "generated_at": "2026-12-04T12:37:48.406838+00:00",
+  "generated_at": "2026-12-05T12:32:01.501865+00:00",
   "items": {
    "3090": {
     "used": {
