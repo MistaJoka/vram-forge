@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05",
+ "generated_at": "2026-12-06",
  "held": [],
  "items": {
   "3090": {
@@ -429,15 +429,15 @@
  },
  "schema": 1,
  "signal": {
-  "generated_at": "2026-12-05T12:32:01.501865+00:00",
+  "generated_at": "2026-12-06T12:34:07.329255+00:00",
   "items": {
    "3090": {
     "used": {
      "high": 1600.0,
      "last_seen": "2026-11-16",
      "low": 1200.0,
-     "median": 1500.0,
-     "n": 16,
+     "median": 1475.0,
+     "n": 14,
      "samples": [
       {
        "date": "2026-11-16",
@@ -614,7 +614,7 @@
      "last_seen": "2026-11-15",
      "low": 1600.0,
      "median": 1800.0,
-     "n": 11,
+     "n": 10,
      "samples": [
       {
        "date": "2026-11-15",
@@ -661,20 +661,6 @@
     }
    },
    "ddr5": {
-    "new_deal": {
-     "high": 399.99,
-     "last_seen": "2026-11-05",
-     "low": 399.99,
-     "median": 399.99,
-     "n": 1,
-     "samples": [
-      {
-       "date": "2026-11-05",
-       "price": 399.99,
-       "url": "https://www.reddit.com/r/buildapcsales/comments/1xmkxkc/ram_microcenter_in_store_only_gskill_flare_x5/"
-      }
-     ]
-    },
     "used": {
      "high": 475.0,
      "last_seen": "2026-11-17",
@@ -729,8 +715,8 @@
      "high": 425.0,
      "last_seen": "2026-11-14",
      "low": 100.0,
-     "median": 225.0,
-     "n": 7,
+     "median": 212.5,
+     "n": 6,
      "samples": [
       {
        "date": "2026-11-14",
