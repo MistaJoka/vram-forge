@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06",
+ "generated_at": "2026-12-08",
  "held": [],
  "items": {
   "3090": {
@@ -429,15 +429,15 @@
  },
  "schema": 1,
  "signal": {
-  "generated_at": "2026-12-06T12:34:07.329255+00:00",
+  "generated_at": "2026-12-08T12:32:18.291339+00:00",
   "items": {
    "3090": {
     "used": {
      "high": 1600.0,
      "last_seen": "2026-11-16",
-     "low": 1200.0,
-     "median": 1475.0,
-     "n": 14,
+     "low": 1300.0,
+     "median": 1437.5,
+     "n": 10,
      "samples": [
       {
        "date": "2026-11-16",
@@ -610,11 +610,11 @@
      ]
     },
     "used": {
-     "high": 2650.0,
+     "high": 2000.0,
      "last_seen": "2026-11-15",
      "low": 1600.0,
-     "median": 1800.0,
-     "n": 10,
+     "median": 1725.0,
+     "n": 7,
      "samples": [
       {
        "date": "2026-11-15",
@@ -644,29 +644,13 @@
      ]
     }
    },
-   "5090": {
-    "used": {
-     "high": 4300.0,
-     "last_seen": "2026-11-07",
-     "low": 4300.0,
-     "median": 4300.0,
-     "n": 1,
-     "samples": [
-      {
-       "date": "2026-11-07",
-       "price": 4300.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xpuipj/usauth_nvidia_5090_founders_edition_w_5080/"
-      }
-     ]
-    }
-   },
    "ddr5": {
     "used": {
      "high": 475.0,
      "last_seen": "2026-11-17",
      "low": 280.0,
-     "median": 380.0,
-     "n": 11,
+     "median": 365.0,
+     "n": 10,
      "samples": [
       {
        "date": "2026-11-17",
@@ -712,11 +696,11 @@
      ]
     },
     "used": {
-     "high": 425.0,
+     "high": 399.0,
      "last_seen": "2026-11-14",
      "low": 100.0,
-     "median": 212.5,
-     "n": 6,
+     "median": 200.0,
+     "n": 5,
      "samples": [
       {
        "date": "2026-11-14",
