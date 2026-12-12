@@ -1,9 +1,34 @@
 {
- "generated_at": "2026-12-08",
- "held": [],
+ "generated_at": "2026-12-12",
+ "held": [
+  {
+   "id": "4090",
+   "reason": "source date past the age limit"
+  },
+  {
+   "id": "pro6000",
+   "reason": "source date past the age limit"
+  },
+  {
+   "id": "strix",
+   "reason": "source date past the age limit"
+  },
+  {
+   "id": "macm5",
+   "reason": "source date past the age limit"
+  },
+  {
+   "id": "ddr5",
+   "reason": "source date past the age limit"
+  },
+  {
+   "id": "nvme",
+   "reason": "37% move needs 2 hosts agreeing, found 1"
+  }
+ ],
  "items": {
   "3090": {
-   "as_of": "2026-11-14",
+   "as_of": "2026-12-01",
    "hist": [
     [
      "2020-09",
@@ -32,17 +57,25 @@
     [
      "2026-11",
      1626
+    ],
+    [
+     "2026-12",
+     1492
     ]
    ],
-   "price": 1626,
+   "price": 1492,
    "sources": [
     {
-     "name": "OpenClaw DC used RTX 3090 (eBay average)",
-     "url": "https://openclawdc.com/gear/rtx-3090/"
+     "name": "GPU Poet",
+     "url": "https://gpupoet.com/gpu/market-report/gpu-market-report-december-2026"
     },
     {
-     "name": "ComputingForGeeks (eBay sold value, Nov 21)",
-     "url": "https://computingforgeeks.com/black-friday-gpu-deals/"
+     "name": "ComputingForGeeks",
+     "url": "https://computingforgeeks.com/gpu-prices/"
+    },
+    {
+     "name": "OpenClawDC",
+     "url": "https://openclawdc.com/blog/is-a-used-rtx-3090-worth-it-local-llm/"
     }
    ]
   },
@@ -75,7 +108,7 @@
    ]
   },
   "5060ti": {
-   "as_of": "2026-11-23",
+   "as_of": "2026-12-01",
    "hist": [
     [
      "2025-04",
@@ -96,22 +129,26 @@
     [
      "2026-11",
      829.99
+    ],
+    [
+     "2026-12",
+     799
     ]
    ],
-   "price": 829.99,
+   "price": 799,
    "sources": [
     {
-     "name": "ComputingForGeeks Black Friday GPU deals",
-     "url": "https://computingforgeeks.com/black-friday-gpu-deals/"
+     "name": "Capital and Compute",
+     "url": "https://capitalandcompute.net/gpu-prices/nvidia/"
     },
     {
-     "name": "Tech Insider GPU prices (Nov 3 low)",
-     "url": "https://tech-insider.org/gpu-prices-2026/"
+     "name": "ComputingForGeeks",
+     "url": "https://computingforgeeks.com/gpu-prices/"
     }
    ]
   },
   "5070ti": {
-   "as_of": "2026-11-23",
+   "as_of": "2026-12-01",
    "hist": [
     [
      "2025-02",
@@ -132,22 +169,26 @@
     [
      "2026-11",
      1449.99
+    ],
+    [
+     "2026-12",
+     1479
     ]
    ],
-   "price": 1449.99,
+   "price": 1479,
    "sources": [
     {
-     "name": "ComputingForGeeks Black Friday GPU deals",
-     "url": "https://computingforgeeks.com/black-friday-gpu-deals/"
+     "name": "Capital and Compute",
+     "url": "https://capitalandcompute.net/gpu-prices/nvidia/"
     },
     {
-     "name": "Tech Insider GPU prices (Nov 3 low)",
-     "url": "https://tech-insider.org/gpu-prices-2026/"
+     "name": "ComputingForGeeks",
+     "url": "https://computingforgeeks.com/gpu-prices/"
     }
    ]
   },
   "5080": {
-   "as_of": "2026-11-12",
+   "as_of": "2026-12-01",
    "hist": [
     [
      "2025-01",
@@ -168,22 +209,26 @@
     [
      "2026-11",
      1999.99
+    ],
+    [
+     "2026-12",
+     2149
     ]
    ],
-   "price": 1999.99,
+   "price": 2149,
    "sources": [
     {
-     "name": "Tech Insider GPU prices (lowest store-sold, Nov 12)",
-     "url": "https://tech-insider.org/gpu-prices-2026/"
+     "name": "Capital and Compute",
+     "url": "https://capitalandcompute.net/gpu-prices/nvidia/"
     },
     {
-     "name": "Wccftech (Best Buy, Oct 28)",
-     "url": "https://wccftech.com/nvidia-geforce-rtx-5080-prices-soar-past-2000-at-us-retailers-as-neweggs-own-inventory-runs-dry/"
+     "name": "ComputingForGeeks",
+     "url": "https://computingforgeeks.com/gpu-prices/"
     }
    ]
   },
   "5090": {
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "hist": [
     [
      "2025-01",
@@ -212,21 +257,21 @@
     [
      "2026-11",
      6800
+    ],
+    [
+     "2026-12",
+     6499
     ]
    ],
-   "price": 6800,
+   "price": 6499,
    "sources": [
     {
-     "name": "NoobFeed",
-     "url": "https://www.noobfeed.com/hardware/graphics-card-price-global-market"
+     "name": "Capital and Compute",
+     "url": "https://capitalandcompute.net/gpu-prices/nvidia/"
     },
     {
      "name": "Tech Insider",
      "url": "https://tech-insider.org/gpu-price-tracking-2026-rtx-5090-6919-tomshardware-lowest-prices/"
-    },
-    {
-     "name": "ComputingForGeeks",
-     "url": "https://computingforgeeks.com/gpu-prices/"
     }
    ]
   },
@@ -367,7 +412,7 @@
    ]
   },
   "spark": {
-   "as_of": "2026-11-27",
+   "as_of": "2026-12-07",
    "hist": [
     [
      "2025-10",
@@ -380,17 +425,21 @@
     [
      "2026-11",
      6950
+    ],
+    [
+     "2026-12",
+     6950
     ]
    ],
    "price": 6950,
    "sources": [
     {
-     "name": "OpenClaw DC",
-     "url": "https://openclawdc.com/gear/dgx-spark/"
+     "name": "ComputingForGeeks",
+     "url": "https://computingforgeeks.com/dgx-spark-vs-strix-halo-vs-mac-studio/"
     },
     {
-     "name": "Micro Center",
-     "url": "https://www.microcenter.com/product/699008/nvidia-dgx-spark"
+     "name": "OpenClawDC",
+     "url": "https://openclawdc.com/gear/rtx-pro-6000/"
     }
    ]
   },
@@ -429,15 +478,15 @@
  },
  "schema": 1,
  "signal": {
-  "generated_at": "2026-12-08T12:32:18.291339+00:00",
+  "generated_at": "2026-12-12T12:30:05.593714+00:00",
   "items": {
    "3090": {
     "used": {
-     "high": 1600.0,
+     "high": 1500.0,
      "last_seen": "2026-11-16",
-     "low": 1300.0,
-     "median": 1437.5,
-     "n": 10,
+     "low": 1375.0,
+     "median": 1425.0,
+     "n": 6,
      "samples": [
       {
        "date": "2026-11-16",
@@ -469,11 +518,11 @@
    },
    "4090": {
     "used": {
-     "high": 2800.0,
+     "high": 2600.0,
      "last_seen": "2026-11-16",
      "low": 2600.0,
      "median": 2600.0,
-     "n": 4,
+     "n": 3,
      "samples": [
       {
        "date": "2026-11-16",
@@ -489,11 +538,6 @@
        "date": "2026-11-16",
        "price": 2600.0,
        "url": "https://www.reddit.com/r/hardwareswap/comments/1xy2bh7/usawa_h_gigabyte_gaming_oc_4090_w_paypal_local/"
-      },
-      {
-       "date": "2026-11-11",
-       "price": 2800.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xt9xoi/usany_h_4090_msi_liquid_suprim_x_w_local_cash/"
       }
      ]
     }
@@ -502,9 +546,9 @@
     "used": {
      "high": 1500.0,
      "last_seen": "2026-11-15",
-     "low": 450.0,
+     "low": 470.0,
      "median": 490.0,
-     "n": 5,
+     "n": 3,
      "samples": [
       {
        "date": "2026-11-15",
@@ -520,16 +564,6 @@
        "date": "2026-11-13",
        "price": 490.0,
        "url": "https://www.reddit.com/r/hardwareswap/comments/1xvcee4/usacah_pny_5060ti_8gb_w_paypal_local_cash/"
-      },
-      {
-       "date": "2026-11-10",
-       "price": 450.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xspnwa/usaalh_rtx_5060_ti_8gb_pny_w_paypal_local_cash/"
-      },
-      {
-       "date": "2026-11-10",
-       "price": 625.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xsdsnp/usacoh_pny_rtx_5060_ti_16gb_w_paypal_local_cash/"
       }
      ]
     }
@@ -610,11 +644,11 @@
      ]
     },
     "used": {
-     "high": 2000.0,
+     "high": 1725.0,
      "last_seen": "2026-11-15",
      "low": 1600.0,
-     "median": 1725.0,
-     "n": 7,
+     "median": 1662.5,
+     "n": 2,
      "samples": [
       {
        "date": "2026-11-15",
@@ -625,21 +659,6 @@
        "date": "2026-11-14",
        "price": 1600.0,
        "url": "https://www.reddit.com/r/hardwareswap/comments/1xvo4r6/usaca_h_pny_5080_oc_w_local_cash_paypal/"
-      },
-      {
-       "date": "2026-11-12",
-       "price": 1850.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xtz2io/usanyhgigabyte_rtx_5080_sff_w_local_cash_only/"
-      },
-      {
-       "date": "2026-11-11",
-       "price": 1800.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xtcbnx/usaca_h_pny_rtx_5080_w_local_cash/"
-      },
-      {
-       "date": "2026-11-11",
-       "price": 1700.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xt9e1y/usatn_h_brand_new_pny_5080_w_paypal_local_cash/"
       }
      ]
     }
@@ -649,8 +668,8 @@
      "high": 475.0,
      "last_seen": "2026-11-17",
      "low": 280.0,
-     "median": 365.0,
-     "n": 10,
+     "median": 380.0,
+     "n": 7,
      "samples": [
       {
        "date": "2026-11-17",
@@ -681,26 +700,12 @@
     }
    },
    "nvme": {
-    "new_deal": {
-     "high": 199.24,
-     "last_seen": "2026-11-11",
-     "low": 199.24,
-     "median": 199.24,
-     "n": 1,
-     "samples": [
-      {
-       "date": "2026-11-11",
-       "price": 199.24,
-       "url": "https://www.reddit.com/r/buildapcsales/comments/1xt4grg/ssd_crucial_p5_plus_2tb_gen4_nvme_m2_ssd_with/"
-      }
-     ]
-    },
     "used": {
      "high": 399.0,
      "last_seen": "2026-11-14",
-     "low": 100.0,
-     "median": 200.0,
-     "n": 5,
+     "low": 190.0,
+     "median": 212.5,
+     "n": 4,
      "samples": [
       {
        "date": "2026-11-14",
@@ -721,11 +726,6 @@
        "date": "2026-11-13",
        "price": 225.0,
        "url": "https://www.reddit.com/r/hardwareswap/comments/1xvdgqk/usaflh_samsung_980_pro_2tb_nvme_w_paypal/"
-      },
-      {
-       "date": "2026-11-10",
-       "price": 100.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xscy1y/usaco_h_4090_tuf_4090_suprim_liquid_x_128gb_4x32/"
       }
      ]
     }
