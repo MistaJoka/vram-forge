@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-12",
+ "generated_at": "2026-12-13",
  "held": [
   {
+   "id": "3090",
+   "reason": "older than the current price"
+  },
+  {
    "id": "4090",
-   "reason": "source date past the age limit"
+   "reason": "older than the current price"
   },
   {
    "id": "pro6000",
-   "reason": "source date past the age limit"
-  },
-  {
-   "id": "strix",
-   "reason": "source date past the age limit"
+   "reason": "older than the current price"
   },
   {
    "id": "macm5",
@@ -108,7 +108,7 @@
    ]
   },
   "5060ti": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-07",
    "hist": [
     [
      "2025-04",
@@ -132,18 +132,22 @@
     ],
     [
      "2026-12",
-     799
+     850
     ]
    ],
-   "price": 799,
+   "price": 850,
    "sources": [
     {
-     "name": "Capital and Compute",
-     "url": "https://capitalandcompute.net/gpu-prices/nvidia/"
+     "name": "ComputingForGeeks ComfyUI GPU guide",
+     "url": "https://computingforgeeks.com/best-gpu-for-stable-diffusion-comfyui/"
     },
     {
-     "name": "ComputingForGeeks",
-     "url": "https://computingforgeeks.com/gpu-prices/"
+     "name": "ComputingForGeeks LLM GPU guide",
+     "url": "https://computingforgeeks.com/best-gpu-for-llm/"
+    },
+    {
+     "name": "Capital and Compute Nvidia price tracker",
+     "url": "https://capitalandcompute.net/gpu-prices/nvidia/"
     }
    ]
   },
@@ -188,7 +192,7 @@
    ]
   },
   "5080": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-07",
    "hist": [
     [
      "2025-01",
@@ -212,23 +216,23 @@
     ],
     [
      "2026-12",
-     2149
+     2300
     ]
    ],
-   "price": 2149,
+   "price": 2300,
    "sources": [
     {
-     "name": "Capital and Compute",
-     "url": "https://capitalandcompute.net/gpu-prices/nvidia/"
+     "name": "ComputingForGeeks ComfyUI GPU guide",
+     "url": "https://computingforgeeks.com/best-gpu-for-stable-diffusion-comfyui/"
     },
     {
-     "name": "ComputingForGeeks",
-     "url": "https://computingforgeeks.com/gpu-prices/"
+     "name": "Capital and Compute Nvidia price tracker",
+     "url": "https://capitalandcompute.net/gpu-prices/nvidia/"
     }
    ]
   },
   "5090": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-07",
    "hist": [
     [
      "2025-01",
@@ -260,18 +264,26 @@
     ],
     [
      "2026-12",
-     6499
+     7100
     ]
    ],
-   "price": 6499,
+   "price": 7100,
    "sources": [
     {
-     "name": "Capital and Compute",
-     "url": "https://capitalandcompute.net/gpu-prices/nvidia/"
+     "name": "ComputingForGeeks ComfyUI GPU guide",
+     "url": "https://computingforgeeks.com/best-gpu-for-stable-diffusion-comfyui/"
     },
     {
-     "name": "Tech Insider",
-     "url": "https://tech-insider.org/gpu-price-tracking-2026-rtx-5090-6919-tomshardware-lowest-prices/"
+     "name": "ComputingForGeeks LLM GPU guide",
+     "url": "https://computingforgeeks.com/best-gpu-for-llm/"
+    },
+    {
+     "name": "GPU Poet RTX 5090 December 2026",
+     "url": "https://gpupoet.com/gpu/learn/price/december-2026/nvidia-geforce-rtx-5090"
+    },
+    {
+     "name": "Capital and Compute Nvidia price tracker",
+     "url": "https://capitalandcompute.net/gpu-prices/nvidia/"
     }
    ]
   },
@@ -478,7 +490,7 @@
  },
  "schema": 1,
  "signal": {
-  "generated_at": "2026-12-12T12:30:05.593714+00:00",
+  "generated_at": "2026-12-13T12:30:04.448722+00:00",
   "items": {
    "3090": {
     "used": {
@@ -572,9 +584,9 @@
     "new_deal": {
      "high": 1229.99,
      "last_seen": "2026-11-14",
-     "low": 999.99,
-     "median": 1229.495,
-     "n": 4,
+     "low": 1229.99,
+     "median": 1229.99,
+     "n": 2,
      "samples": [
       {
        "date": "2026-11-14",
@@ -585,25 +597,15 @@
        "date": "2026-11-13",
        "price": 1229.99,
        "url": "https://www.reddit.com/r/buildapcsales/comments/1xvdu09/gpu_pny_5070_ti_oc_triplefan_122999/"
-      },
-      {
-       "date": "2026-11-12",
-       "price": 1229.0,
-       "url": "https://www.reddit.com/r/buildapcsales/comments/1xuq3ju/gpu_pny_5070_ti_16gb_staples_122999/"
-      },
-      {
-       "date": "2026-11-12",
-       "price": 999.99,
-       "url": "https://www.reddit.com/r/buildapcsales/comments/1xu4epg/gpu_pny_5070_ti_16gb_walmart_99999/"
       }
      ]
     },
     "used": {
      "high": 1300.0,
      "last_seen": "2026-11-13",
-     "low": 1100.0,
-     "median": 1162.5,
-     "n": 4,
+     "low": 1175.0,
+     "median": 1237.5,
+     "n": 2,
      "samples": [
       {
        "date": "2026-11-13",
@@ -614,16 +616,6 @@
        "date": "2026-11-13",
        "price": 1175.0,
        "url": "https://www.reddit.com/r/hardwareswap/comments/1xuwi4a/usafl_hasus_prime_5070_ti_w_paypal_gs_local_cash/"
-      },
-      {
-       "date": "2026-11-12",
-       "price": 1100.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xul7b9/usaca_h_gigabyte_aero_geforce_rtx_5070ti_graphics/"
-      },
-      {
-       "date": "2026-11-12",
-       "price": 1150.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xudm95/usamihmsi_ventus_3x_5070_ti_16gb_w_ppgslocal_cash/"
       }
      ]
     }
