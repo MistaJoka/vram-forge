@@ -1,25 +1,17 @@
 {
- "generated_at": "2026-12-13",
+ "generated_at": "2026-12-14",
  "held": [
   {
-   "id": "3090",
+   "id": "5080",
    "reason": "older than the current price"
   },
   {
-   "id": "4090",
+   "id": "5090",
    "reason": "older than the current price"
   },
   {
-   "id": "pro6000",
+   "id": "5060ti",
    "reason": "older than the current price"
-  },
-  {
-   "id": "macm5",
-   "reason": "source date past the age limit"
-  },
-  {
-   "id": "ddr5",
-   "reason": "source date past the age limit"
   },
   {
    "id": "nvme",
@@ -152,7 +144,7 @@
    ]
   },
   "5070ti": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-04",
    "hist": [
     [
      "2025-02",
@@ -176,18 +168,18 @@
     ],
     [
      "2026-12",
-     1479
+     1499.11
     ]
    ],
-   "price": 1479,
+   "price": 1499.11,
    "sources": [
     {
-     "name": "Capital and Compute",
-     "url": "https://capitalandcompute.net/gpu-prices/nvidia/"
+     "name": "ComputingForGeeks Black Friday GPU deals",
+     "url": "https://computingforgeeks.com/black-friday-gpu-deals/"
     },
     {
-     "name": "ComputingForGeeks",
-     "url": "https://computingforgeeks.com/gpu-prices/"
+     "name": "Capital and Compute NVIDIA price tracker",
+     "url": "https://capitalandcompute.net/gpu-prices/nvidia/"
     }
    ]
   },
@@ -288,7 +280,7 @@
    ]
   },
   "ddr5": {
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-09",
    "hist": [
     [
      "2025-01",
@@ -312,23 +304,23 @@
     ],
     [
      "2026-12",
-     539.99
+     479.99
     ]
    ],
-   "price": 539.99,
+   "price": 479.99,
    "sources": [
     {
-     "name": "Micro Center G.Skill Flare X5 32GB (2x16GB) DDR5-6000 CL36",
-     "url": "https://www.microcenter.com/product/653727/gskill-flare-x5-series-32gb-(2-x-16gb)-ddr5-6000-pc5-48000-cl36-dual-channel-desktop-memory-kit-f5-6000j3636f16gx2-fx5-black"
+     "name": "ComputingForGeeks RAM prices",
+     "url": "https://computingforgeeks.com/ram-prices/"
     },
     {
-     "name": "Newegg G.Skill Trident Z5 RGB 32GB (2x16GB) DDR5-6000 CL36",
-     "url": "https://www.newegg.com/g-skill-trident-z5-rgb-series-32gb-ddr5-6000-cas-latency-cl36-desktop-memory-black/p/N82E16820374351"
+     "name": "Tom's Hardware RAM price index",
+     "url": "https://www.tomshardware.com/pc-components/ram/ram-price-index-2026-lowest-price-on-ddr5-and-ddr4-memory-of-all-capacities"
     }
    ]
   },
   "macm5": {
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-14",
    "hist": [
     [
      "2026-10",
@@ -336,18 +328,18 @@
     ],
     [
      "2026-12",
-     5899
+     5099
     ]
    ],
-   "price": 5899,
+   "price": 5099,
    "sources": [
     {
-     "name": "Apple Store Mac Studio M5 Max 128GB/2TB",
-     "url": "https://www.apple.com/shop/buy-mac/mac-studio/m5-max-chip-18-core-cpu-40-core-gpu-128gb-memory-2tb-storage"
+     "name": "Apple Store",
+     "url": "https://www.apple.com/shop/buy-mac/mac-studio/m5-max-chip-18-core-cpu-40-core-gpu-128gb-memory-512gb-storage"
     },
     {
-     "name": "B&H Photo Mac Studio M5 Max 128GB/2TB",
-     "url": "https://www.bhphotovideo.com/c/product/1997808-REG/apple_ms_m5m_16_mac_studio_m5_max.html"
+     "name": "B&H Photo Video",
+     "url": "https://www.bhphotovideo.com/c/product/1997807-REG/apple_ms_m5m_15_mac_studio_m5_max.html"
     }
    ]
   },
@@ -388,7 +380,7 @@
    ]
   },
   "pro6000": {
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-13",
    "hist": [
     [
      "2025-10",
@@ -404,27 +396,23 @@
     ],
     [
      "2026-12",
-     16499.99
+     16999
     ]
    ],
-   "price": 16499.99,
+   "price": 16999,
    "sources": [
     {
-     "name": "Micro Center PNY RTX Pro 6000 Blackwell Workstation Edition",
-     "url": "https://www.microcenter.com/product/694549/pny-nvidia-rtx-pro-6000-blackwell-workstation-edition-dual-fan-ai-workstation-graphics-card"
+     "name": "GPU Poet listings",
+     "url": "https://gpupoet.com/gpu/shop/nvidia-rtx-pro-6000-blackwell-workstation"
     },
     {
-     "name": "Newegg NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
-     "url": "https://www.newegg.com/nvidia-blackwell-rtx-pro-6000-96gb-graphic-card/p/N82E16814132106"
-    },
-    {
-     "name": "Micro Center NVIDIA RTX PRO 6000 Blackwell Workstation Edition (OEM)",
-     "url": "https://www.microcenter.com/product/711665/nvidia-rtx-pro-6000-blackwell-workstation-edition-dual-fan-ai-workstation-graphics-card-(oem)"
+     "name": "Wccftech",
+     "url": "https://wccftech.com/nvidia-96-gb-rtx-pro-6000-blackwell-now-costs-16000-usd-double-its-original-price/"
     }
    ]
   },
   "spark": {
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-14",
    "hist": [
     [
      "2025-10",
@@ -440,18 +428,18 @@
     ],
     [
      "2026-12",
-     6950
+     6949.99
     ]
    ],
-   "price": 6950,
+   "price": 6949.99,
    "sources": [
     {
-     "name": "ComputingForGeeks",
-     "url": "https://computingforgeeks.com/dgx-spark-vs-strix-halo-vs-mac-studio/"
+     "name": "Micro Center",
+     "url": "https://www.microcenter.com/product/699008/dgx_spark;_20_core_arm,_10_cortex-x925__10_cortex-a725_arm;_128gb_lpddr5x_unified_ram;_4tb_solid_state_drive;_nvidia_blackwell_architecture;_nvidia_dg?bvstate=pg%3A2%2Fct%3Ar&osfs=true&osfs=false&showfullsite=true&storeID=071"
     },
     {
-     "name": "OpenClawDC",
-     "url": "https://openclawdc.com/gear/rtx-pro-6000/"
+     "name": "NVIDIA Marketplace",
+     "url": "https://marketplace.nvidia.com/en-us/enterprise/personal-ai-supercomputers/nvidia-dgx-spark/"
     }
    ]
   },
@@ -490,15 +478,15 @@
  },
  "schema": 1,
  "signal": {
-  "generated_at": "2026-12-13T12:30:04.448722+00:00",
+  "generated_at": "2026-12-14T12:30:05.757269+00:00",
   "items": {
    "3090": {
     "used": {
      "high": 1500.0,
      "last_seen": "2026-11-16",
      "low": 1375.0,
-     "median": 1425.0,
-     "n": 6,
+     "median": 1450.0,
+     "n": 5,
      "samples": [
       {
        "date": "2026-11-16",
@@ -556,66 +544,16 @@
    },
    "5060ti": {
     "used": {
-     "high": 1500.0,
+     "high": 470.0,
      "last_seen": "2026-11-15",
      "low": 470.0,
-     "median": 490.0,
-     "n": 3,
+     "median": 470.0,
+     "n": 1,
      "samples": [
       {
        "date": "2026-11-15",
        "price": 470.0,
        "url": "https://www.reddit.com/r/hardwareswap/comments/1xx38jf/usacah_pny_5060ti_8gb_w_paypal_local_cash/"
-      },
-      {
-       "date": "2026-11-14",
-       "price": 1500.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xvn3ob/usaazh_gaming_pc_set_intel_i714700f_5060ti_32_gb/"
-      },
-      {
-       "date": "2026-11-13",
-       "price": 490.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xvcee4/usacah_pny_5060ti_8gb_w_paypal_local_cash/"
-      }
-     ]
-    }
-   },
-   "5070ti": {
-    "new_deal": {
-     "high": 1229.99,
-     "last_seen": "2026-11-14",
-     "low": 1229.99,
-     "median": 1229.99,
-     "n": 2,
-     "samples": [
-      {
-       "date": "2026-11-14",
-       "price": 1229.99,
-       "url": "https://www.reddit.com/r/buildapcsales/comments/1xvpsik/gpu_pny_nvidia_geforce_rtx_5070_ti_oc_122999/"
-      },
-      {
-       "date": "2026-11-13",
-       "price": 1229.99,
-       "url": "https://www.reddit.com/r/buildapcsales/comments/1xvdu09/gpu_pny_5070_ti_oc_triplefan_122999/"
-      }
-     ]
-    },
-    "used": {
-     "high": 1300.0,
-     "last_seen": "2026-11-13",
-     "low": 1175.0,
-     "median": 1237.5,
-     "n": 2,
-     "samples": [
-      {
-       "date": "2026-11-13",
-       "price": 1300.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xvj9h9/usaaz_h_pny_5070_ti_ocw_paypal_local_cash/"
-      },
-      {
-       "date": "2026-11-13",
-       "price": 1175.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xuwi4a/usafl_hasus_prime_5070_ti_w_paypal_gs_local_cash/"
       }
      ]
     }
@@ -638,19 +576,14 @@
     "used": {
      "high": 1725.0,
      "last_seen": "2026-11-15",
-     "low": 1600.0,
-     "median": 1662.5,
-     "n": 2,
+     "low": 1725.0,
+     "median": 1725.0,
+     "n": 1,
      "samples": [
       {
        "date": "2026-11-15",
        "price": 1725.0,
        "url": "https://www.reddit.com/r/hardwareswap/comments/1xwhue8/usanj_h_gigabyte_5080_windforce_v1_w_paypal/"
-      },
-      {
-       "date": "2026-11-14",
-       "price": 1600.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xvo4r6/usaca_h_pny_5080_oc_w_local_cash_paypal/"
       }
      ]
     }
@@ -660,8 +593,8 @@
      "high": 475.0,
      "last_seen": "2026-11-17",
      "low": 280.0,
-     "median": 380.0,
-     "n": 7,
+     "median": 300.0,
+     "n": 5,
      "samples": [
       {
        "date": "2026-11-17",
@@ -687,37 +620,6 @@
        "date": "2026-11-14",
        "price": 475.0,
        "url": "https://www.reddit.com/r/hardwareswap/comments/1xwfnse/usaid_h_gskill_trident_z5_rgb_32gb_2x16gb/"
-      }
-     ]
-    }
-   },
-   "nvme": {
-    "used": {
-     "high": 399.0,
-     "last_seen": "2026-11-14",
-     "low": 190.0,
-     "median": 212.5,
-     "n": 4,
-     "samples": [
-      {
-       "date": "2026-11-14",
-       "price": 200.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xvz7yd/usanm_h_asus_proart_px13_oled_w_4060_xbox_series/"
-      },
-      {
-       "date": "2026-11-13",
-       "price": 399.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xvlzv6/usanyh_price_drop_2tb_intel_ssd_dc_p4600_series_w/"
-      },
-      {
-       "date": "2026-11-13",
-       "price": 190.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xvi7ar/usatx_h_2tb_seagate_gen_4_m2_ssd_w_paypal_local/"
-      },
-      {
-       "date": "2026-11-13",
-       "price": 225.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xvdgqk/usaflh_samsung_980_pro_2tb_nvme_w_paypal/"
       }
      ]
     }
