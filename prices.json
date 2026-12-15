@@ -1,23 +1,6 @@
 {
- "generated_at": "2026-12-14",
- "held": [
-  {
-   "id": "5080",
-   "reason": "older than the current price"
-  },
-  {
-   "id": "5090",
-   "reason": "older than the current price"
-  },
-  {
-   "id": "5060ti",
-   "reason": "older than the current price"
-  },
-  {
-   "id": "nvme",
-   "reason": "37% move needs 2 hosts agreeing, found 1"
-  }
- ],
+ "generated_at": "2026-12-15",
+ "held": [],
  "items": {
   "3090": {
    "as_of": "2026-12-01",
@@ -478,7 +461,7 @@
  },
  "schema": 1,
  "signal": {
-  "generated_at": "2026-12-14T12:30:05.757269+00:00",
+  "generated_at": "2026-12-15T12:30:05.428858+00:00",
   "items": {
    "3090": {
     "used": {
@@ -486,7 +469,7 @@
      "last_seen": "2026-11-16",
      "low": 1375.0,
      "median": 1450.0,
-     "n": 5,
+     "n": 3,
      "samples": [
       {
        "date": "2026-11-16",
@@ -502,16 +485,6 @@
        "date": "2026-11-15",
        "price": 1375.0,
        "url": "https://www.reddit.com/r/hardwareswap/comments/1xx4k9r/usaca_h_xlr8_pny_3090_w_paypal/"
-      },
-      {
-       "date": "2026-11-14",
-       "price": 1500.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xwcw43/usanj_h_zotac_rtx_3090_trinity_oc_w_paypal/"
-      },
-      {
-       "date": "2026-11-14",
-       "price": 1400.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xwajut/usacah_3090_fe_w_paypal_cash/"
       }
      ]
     }
@@ -572,29 +545,15 @@
        "url": "https://www.reddit.com/r/buildapcsales/comments/1xyabmv/gpu_like_new_gigabyte_geforce_rtx_5080_gaming_oc/"
       }
      ]
-    },
-    "used": {
-     "high": 1725.0,
-     "last_seen": "2026-11-15",
-     "low": 1725.0,
-     "median": 1725.0,
-     "n": 1,
-     "samples": [
-      {
-       "date": "2026-11-15",
-       "price": 1725.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xwhue8/usanj_h_gigabyte_5080_windforce_v1_w_paypal/"
-      }
-     ]
     }
    },
    "ddr5": {
     "used": {
-     "high": 475.0,
+     "high": 420.0,
      "last_seen": "2026-11-17",
      "low": 280.0,
      "median": 300.0,
-     "n": 5,
+     "n": 3,
      "samples": [
       {
        "date": "2026-11-17",
@@ -610,16 +569,6 @@
        "date": "2026-11-16",
        "price": 280.0,
        "url": "https://www.reddit.com/r/hardwareswap/comments/1xxgxdd/usamoh_samsung_32gb_4800mhz_ddr5_sodimm_w_paypal/"
-      },
-      {
-       "date": "2026-11-15",
-       "price": 300.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xwtw0q/usawih_samsung_32gb_5600mhz_ddr5_sodimm_w_paypal/"
-      },
-      {
-       "date": "2026-11-14",
-       "price": 475.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xwfnse/usaid_h_gskill_trident_z5_rgb_32gb_2x16gb/"
       }
      ]
     }
