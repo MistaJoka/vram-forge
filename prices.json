@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15",
+ "generated_at": "2026-12-18",
  "held": [],
  "items": {
   "3090": {
@@ -461,119 +461,8 @@
  },
  "schema": 1,
  "signal": {
-  "generated_at": "2026-12-15T12:30:05.428858+00:00",
-  "items": {
-   "3090": {
-    "used": {
-     "high": 1500.0,
-     "last_seen": "2026-11-16",
-     "low": 1375.0,
-     "median": 1450.0,
-     "n": 3,
-     "samples": [
-      {
-       "date": "2026-11-16",
-       "price": 1450.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xxttq4/usaca_h_msi_suprim_rtx_3090_24gb_w_local_cash/"
-      },
-      {
-       "date": "2026-11-15",
-       "price": 1500.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xx76bb/usawa_h_evga_ftw3_ultra_3090_24gb_w_local_cash/"
-      },
-      {
-       "date": "2026-11-15",
-       "price": 1375.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xx4k9r/usaca_h_xlr8_pny_3090_w_paypal/"
-      }
-     ]
-    }
-   },
-   "4090": {
-    "used": {
-     "high": 2600.0,
-     "last_seen": "2026-11-16",
-     "low": 2600.0,
-     "median": 2600.0,
-     "n": 3,
-     "samples": [
-      {
-       "date": "2026-11-16",
-       "price": 2600.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xy0aeh/usatx_h_asus_tuf_4090_w_paypal/"
-      },
-      {
-       "date": "2026-11-16",
-       "price": 2600.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xy01cz/usanmh_gigabyte_rtx_4090_windforce_v2_w_2600/"
-      },
-      {
-       "date": "2026-11-16",
-       "price": 2600.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xy2bh7/usawa_h_gigabyte_gaming_oc_4090_w_paypal_local/"
-      }
-     ]
-    }
-   },
-   "5060ti": {
-    "used": {
-     "high": 470.0,
-     "last_seen": "2026-11-15",
-     "low": 470.0,
-     "median": 470.0,
-     "n": 1,
-     "samples": [
-      {
-       "date": "2026-11-15",
-       "price": 470.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xx38jf/usacah_pny_5060ti_8gb_w_paypal_local_cash/"
-      }
-     ]
-    }
-   },
-   "5080": {
-    "new_deal": {
-     "high": 1566.0,
-     "last_seen": "2026-11-17",
-     "low": 1566.0,
-     "median": 1566.0,
-     "n": 1,
-     "samples": [
-      {
-       "date": "2026-11-17",
-       "price": 1566.0,
-       "url": "https://www.reddit.com/r/buildapcsales/comments/1xyabmv/gpu_like_new_gigabyte_geforce_rtx_5080_gaming_oc/"
-      }
-     ]
-    }
-   },
-   "ddr5": {
-    "used": {
-     "high": 420.0,
-     "last_seen": "2026-11-17",
-     "low": 280.0,
-     "median": 300.0,
-     "n": 3,
-     "samples": [
-      {
-       "date": "2026-11-17",
-       "price": 300.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xyaxv9/usagah32_gb_ddr5_sodimm_5600_mhz_wpaypal/"
-      },
-      {
-       "date": "2026-11-16",
-       "price": 420.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xy3iq5/usatx_h_white_corsair_vengeance_rgb_32gb_ddr5w/"
-      },
-      {
-       "date": "2026-11-16",
-       "price": 280.0,
-       "url": "https://www.reddit.com/r/hardwareswap/comments/1xxgxdd/usamoh_samsung_32gb_4800mhz_ddr5_sodimm_w_paypal/"
-      }
-     ]
-    }
-   }
-  },
+  "generated_at": "2026-12-18T12:45:21.705893+00:00",
+  "items": {},
   "window_days": 30
  }
 }
