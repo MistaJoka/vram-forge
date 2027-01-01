@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30",
+ "generated_at": "2027-01-01",
  "held": [],
  "items": {
   "3090": {
@@ -461,7 +461,7 @@
  },
  "schema": 1,
  "signal": {
-  "generated_at": "2026-12-30T12:39:55.705578+00:00",
+  "generated_at": "2027-01-01T12:36:43.732095+00:00",
   "items": {},
   "window_days": 30
  }
